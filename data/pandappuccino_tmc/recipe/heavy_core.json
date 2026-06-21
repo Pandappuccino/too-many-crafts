@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#G#",
+    "GNG",
+    "#G#"
+  ],
+  "key": {
+    "#": "minecraft:iron_block",
+    "G": "minecraft:gold_block",
+    "N": "minecraft:netherite_block"
+  },
+  "result": {
+    "id": "minecraft:heavy_core"
+  }
+}

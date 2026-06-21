@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#G#",
+    "GNG",
+    " G "
+  ],
+  "key": {
+    "#": "minecraft:emerald",
+    "G": "minecraft:gold_block",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "minecraft:totem_of_undying"
+  }
+}
